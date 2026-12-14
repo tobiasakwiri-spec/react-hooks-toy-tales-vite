@@ -20,15 +20,18 @@ A React single-page application that allows users to browse Pixar toys, add new 
    cd react-hooks-toy-tales-vite
 
 2. Install dependencies:
-   bash
+   ```bash
    npm install
+   ```
 
 3. Start the JSON server backend
-   bash
+   ```bash
    npm run server
+   ```
 
 4. Start the React development server (in a separate terminal):
-   bash
+   ```bash
    npm run dev
+   ```
 
    
